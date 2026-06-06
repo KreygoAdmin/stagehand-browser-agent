@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# User-specific credentials and session state — never commit these
+.env
+sessions/
+
+# Task-specific scraped output — never commit
+output/
+
+# OS
+.DS_Store
+Thumbs.db
